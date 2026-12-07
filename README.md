@@ -51,3 +51,16 @@ python3 axiomtrust_cli.py demo   # 铸玺钤印验玺演示
 
 - **保存价值**：凡多主体系统都有「凭什么信你」的问题——信任若靠声明而不靠溯源，一次冒名就穿透全链。信玺把信任拆成「公理级锚＋逐级授信＋验玺回溯」三件：锚不可私铸、授信必有源、验玺必回溯，断链与越权当场现形。
 - **利用方案**：与体系内核的哈希熔断同谱——锚指纹对应配置哈希，缴玺对应熔断；网关身份分发、MCP 服务准入、共享大脑台账写入许可均可改用信玺模型：根锚铸定后，各服务凭钤印链取信，撤销即断链，无需逐处清票。
+
+<!-- PORTAL:START (auto portal links, do not remove) -->
+
+---
+
+<p align="center">
+  🌐 <a href="https://www.huodouai.com">火斗云智 AIOS · 官网</a> ｜
+  🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope</a> ｜
+  🧭 <a href="https://github.com/tanbopiao#从这里开始--start-here">更多作品 · 门面导航</a>
+</p>
+
+<p align="center"><sub>Portal links auto-appended · 只增不覆盖 · Powered by YUANSHU</sub></p>
+<!-- PORTAL:END -->
