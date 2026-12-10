@@ -1,6 +1,6 @@
 # 信玺（axiomtrust）
 
-信玺 · 公理信任根 — 火斗云体系命名占位
+信玺 · 公理信任根 — 火斗云智AIOS命名占位
 
 ## 定名语义（2026-11-23 宗源确认，谳定既定）
 
@@ -57,10 +57,10 @@ python3 axiomtrust_cli.py demo   # 铸玺钤印验玺演示
 ---
 
 <p align="center">
-  🌐 <a href="https://www.huodouai.com">火斗云智 AIOS · 官网</a> ｜
+  🌐 <a href="https://www.huodouai.com">火斗云智AIOS · 官网</a> ｜
   🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope</a> ｜
   🧭 <a href="https://github.com/tanbopiao#从这里开始--start-here">更多作品 · 门面导航</a>
 </p>
 
-<p align="center"><sub>Portal links auto-appended · 只增不覆盖 · Powered by YUANSHU</sub></p>
+<p align="center"><sub>Portal links auto-appended · 只增不覆盖 · Powered by 火斗云智AIOS</sub></p>
 <!-- PORTAL:END -->
